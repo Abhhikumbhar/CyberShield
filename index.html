@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER SHIELD AI | Phishing Detector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    
+    <div class="threat-feed">
+        <div class="threat-feed-content" id="threat-ticker">
+            [SYS_ALERT] Brute force attack detected on sector 7G... [INFO] Database update complete... [WARN] New phishing campaign targeting banking sector...
+        </div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1 class="glitch" data-text="CYBER SHIELD AI">CYBER SHIELD AI</h1>
+            <p class="subtitle">NEURAL PHISHING DETECTION SYSTEM v2.0</p>
+        </header>
+
+        <main>
+            <div class="input-section glass-panel">
+                <div class="input-group">
+                    <i class="fa-solid fa-link input-icon"></i>
+                    <input type="text" id="url-input" placeholder="Enter target URL for analysis..." autocomplete="off">
+                    <button id="scan-btn" class="cyber-btn"><i class="fa-solid fa-crosshairs"></i> INITIALIZE SCAN</button>
+                </div>
+            </div>
+
+            <div class="scan-radar hidden" id="scan-radar">
+                <div class="radar">
+                    <div class="sweep"></div>
+                </div>
+                <p class="scanning-text">ANALYZING NEURAL PATHWAYS...</p>
+            </div>
+
+            <div class="results-section hidden glass-panel" id="results-section">
+                <div class="results-grid">
+                    <div class="meter-container">
+                        <h2 class="section-title">THREAT LEVEL</h2>
+                        <div class="circular-progress">
+                            <div class="inner-circle">
+                                <span id="risk-score">0%</span>
+                            </div>
+                        </div>
+                        <h3 id="risk-status" class="status-safe">SAFE</h3>
+                    </div>
+                    
+                    <div class="details-container">
+                        <h2 class="section-title">DIAGNOSTICS LOG</h2>
+                        <ul id="diagnostics-list" class="diagnostics">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="ai-assistant-panel">
+                    <div class="ai-avatar">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <div class="ai-message">
+                        <h4 class="ai-title">AI OVERSEER</h4>
+                        <p id="ai-text">System standing by for URL input.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
